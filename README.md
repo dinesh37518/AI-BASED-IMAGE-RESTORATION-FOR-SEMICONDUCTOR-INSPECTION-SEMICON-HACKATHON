@@ -144,10 +144,6 @@ img = np.load("sample.npy")
   <img src="results/restoration_comparison.png" width="700"/>
 </p>
 
-> 📌 Replace the images above with the screenshots generated from your Colab outputs.
-
-<img width="1026" height="502" alt="image" src="https://github.com/user-attachments/assets/b4fc120f-e472-400d-b1f5-385530123cd4" />
-
 
 ## 📈 Performance Highlights
 
