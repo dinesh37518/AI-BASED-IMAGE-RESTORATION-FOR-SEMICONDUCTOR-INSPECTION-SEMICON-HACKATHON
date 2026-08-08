@@ -1,0 +1,11 @@
+venv/
+data/train/
+data/sample_dataset/
+checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+runs/
+eval_results/
+demo_outputs/
+.pytest_cache/
