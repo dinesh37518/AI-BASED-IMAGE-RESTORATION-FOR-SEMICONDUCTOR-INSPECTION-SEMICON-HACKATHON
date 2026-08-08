@@ -135,9 +135,8 @@ img = np.load("sample.npy")
 
 ### Noisy → Restored
 
-| Input                          | Restored                          |
-| ------------------------------ | --------------------------------- |
-| ![](results/noisy_example.png) | ![](results/restored_example.png) |
+<img width="452" height="623" alt="image" src="https://github.com/user-attachments/assets/bd5780ec-ff95-4606-a642-a4630c49694d" />
+
 
 ### Restoration Comparison
 
