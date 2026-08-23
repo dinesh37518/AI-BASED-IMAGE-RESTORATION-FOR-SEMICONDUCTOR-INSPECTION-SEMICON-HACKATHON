@@ -193,7 +193,7 @@ img = np.load("sample.npy")
 ## 👨‍💻 Author
 
 <p align="center">
-  <b>Angu Abishek M</b><br/>
+  <b>Dineshkumar M</b><br/>
   Electronics and Communication Engineering<br/>
   V.S.B Engineering College, Karur
 </p>
