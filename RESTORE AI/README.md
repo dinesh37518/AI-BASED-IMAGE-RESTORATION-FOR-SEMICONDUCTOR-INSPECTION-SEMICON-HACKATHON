@@ -100,7 +100,7 @@ RESTORE AI/
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/anguabishek17/AI-BASED-IMAGE-RESTORATION-FOR-SEMICONDUCTOR-INSPECTION-SEMICON-HACKATHON.git
+git clone https://github.com/dinesh37518/AI-BASED-IMAGE-RESTORATION-FOR-SEMICONDUCTOR-INSPECTION-SEMICON-HACKATHON.git
 cd RESTORE-AI
 
 pip install -r requirements.txt
